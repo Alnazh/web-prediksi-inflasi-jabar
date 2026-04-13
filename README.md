@@ -97,12 +97,6 @@ Buka browser: **http://localhost:5000**
 - **Analisis Model** – training history, metrik, arsitektur ANN
 - **Dark / Light Mode** – toggle tema Dasher Bootstrap
 
-## Deployment (Heroku / Railway / Render)
-```bash
-# Procfile (buat file baru)
-echo "web: gunicorn app:app" > Procfile
-```
-
 ## Teknologi
 - Python 3.10+, Flask 3, TensorFlow/Keras, Scikit-learn
 - Bootstrap 5 + Dasher Theme (dark/light switch)
